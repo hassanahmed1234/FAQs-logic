@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 600px;
+    width: 100%;
+    overflow: hidden;
+    background-image: url(assets/background\ 1.avif);
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+   
+  
+}
+.main{
+    width: 400px;
+    min-height: 250px;
+    max-height: auto;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+    background-color: rgba(88, 71, 163, 0.61);
+    border-radius: 10px;
+     padding: 20px 0;
+
+    
+    
+}
+h1{
+    font-weight: 700;
+}
+.faq{
+    height: auto;
+    width: 400px;
+    background-color: #eceaea;
+    margin-bottom: 10px;
+   
+   
+}
+.que{
+    color: rgb(36, 15, 75);
+ text-align: center;
+ font-weight: bold;
+}
+.ans{
+ text-align: center;
+}
